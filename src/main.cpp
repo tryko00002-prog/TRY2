@@ -5,6 +5,8 @@ void setup() {
     Serial.println("Hello World!");
     Serial.println("Bye World!");
     Serial.println("Goodbye World!");
+    Serial.println("Goodbye World!");
+    Serial.println("Last bye world!");
 }
 
 void loop() {
